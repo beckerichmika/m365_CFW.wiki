@@ -1,0 +1,24 @@
+# This page describes how the TM1637 chip of the controller works
+
+* General information
+  * 5V Input
+  * Connected to GPIO P0.09
+
+| Symbol  | Grid  | Segment  |
+|:-:|:-:|:-:|
+
+| Bat1  | 5  | 1  |
+| Bat2  | 5  | 2  |
+| Bat3  | 5  | 3  |
+| Bat4  | 5  | 4  |
+| Bat5  | 5  | 5  |
+| Err   | 5  | 7  |
+| Temp  | 5  | 8  |
+| km/h  | 6  | 1  |
+| mp/h  | 6  | 2  |
+| ECO   | 6  | 3  |
+| D     | 6  | 4  |
+| S     | 6  | 5  |
+| LED   | 6  | 6  |
+| BT    | 6  | 7  |
+
