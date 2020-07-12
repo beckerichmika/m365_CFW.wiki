@@ -3,6 +3,9 @@
 * General information
   * 5V Input
   * Connected to GPIO P0.09
+  * Every LED is referenced as a Segment of a Grid. The TM1637 has 6 Grids with 8 Segments per Grid
+
+* This table shows how the LEDs are connected
 
 | Symbol  | Grid  | Segment  |
 |:-:|:-:|:-:|
@@ -21,4 +24,6 @@
 | S     | 6  | 5  |
 | LED   | 6  | 6  |
 | BT    | 6  | 7  |
+
+* This picture shows how the 7seg-displays are connected
 
