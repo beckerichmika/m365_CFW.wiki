@@ -26,4 +26,4 @@
 | BT    | 6  | 7  |
 
 * This picture shows how the 7seg-displays are connected
-
+![](https://github.com/beckerichmika/m365_CFW/blob/master/docs/display.png)
