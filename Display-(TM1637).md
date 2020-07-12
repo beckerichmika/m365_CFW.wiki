@@ -6,7 +6,6 @@
 
 | Symbol  | Grid  | Segment  |
 |:-:|:-:|:-:|
-
 | Bat1  | 5  | 1  |
 | Bat2  | 5  | 2  |
 | Bat3  | 5  | 3  |
